@@ -12,7 +12,9 @@ Who can reach what in a Supabase app: its users, another company, somebody who h
 
 On [Basejump](https://github.com/usebasejump/basejump), an open source app by others, 480 checks matched its documentation.
 
-[![The first page of a report: do not launch yet](https://raw.githubusercontent.com/AhmedSec8/supabase-access-review/main/docs/images/report-en.png)](https://github.com/AhmedSec8/supabase-access-review)
+A report on its demo app, after four rules were loosened on purpose:
+
+<a href="https://github.com/AhmedSec8/supabase-access-review"><img src="https://raw.githubusercontent.com/AhmedSec8/supabase-access-review/main/docs/images/report-en.png" width="520" alt="First page of the report: do not launch yet. Invoices are open to anybody who opens an account."></a>
 
 ### [saas-access-control-review](https://github.com/AhmedSec8/saas-access-control-review)
 

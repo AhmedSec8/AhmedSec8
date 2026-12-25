@@ -1,0 +1,36 @@
+# Ahmed Obad
+
+**Application security for web apps, APIs, Supabase and Android.** I test who can reach what, then verify the fixes. Reports in English and Arabic.
+
+Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? The projects below answer these questions with tests that anybody can run again.
+
+## Projects
+
+### [supabase-access-review](https://github.com/AhmedSec8/supabase-access-review)
+
+Who can reach what in a Supabase app: its users, another company, somebody who has left, and an AI assistant that works for one of them. The report names the rule to blame and the repair.
+
+On [Basejump](https://github.com/usebasejump/basejump), an open source app by others, 480 checks matched its documentation.
+
+[![The first page of a report: do not launch yet](https://raw.githubusercontent.com/AhmedSec8/supabase-access-review/main/docs/images/report-en.png)](https://github.com/AhmedSec8/supabase-access-review)
+
+### [saas-access-control-review](https://github.com/AhmedSec8/saas-access-control-review)
+
+Two companies share one app. Seven people sign in and try its operations, and the PostgreSQL database is read to see what really changed. The same review found five permission problems in [VAmPI](https://github.com/erev0s/VAmPI), a public training API.
+
+### [android-session-isolation](https://github.com/AhmedSec8/android-session-isolation)
+
+Can an old response show one user's data to the next user on the same phone? A Kotlin test kit with a demo app, the fix and a retest.
+
+## How I work
+
+- The scope is agreed in writing first: which roles, which workflows, which copy of the app.
+- I use test accounts and invented data on a local or staging copy.
+- The report has the steps, the evidence, the impact and a suggested fix. It also says what I did not test.
+- After the repair I run the same checks again.
+
+I am in the final year of a cybersecurity degree. The projects are built with AI assistance and tested on every change.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-obad-046b14457/) · [Upwork](https://www.upwork.com/freelancers/~0101a13ce67cd2cf15)

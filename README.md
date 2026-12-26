@@ -35,4 +35,4 @@ I am in the final year of a cybersecurity degree. The projects are built with AI
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-obad-046b14457/) · [Upwork](https://www.upwork.com/freelancers/~0101a13ce67cd2cf15)
+[LinkedIn](https://www.linkedin.com/in/ahmedsec8/) · [Upwork](https://www.upwork.com/freelancers/~0101a13ce67cd2cf15)

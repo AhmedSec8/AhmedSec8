@@ -4,6 +4,8 @@
 
 Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? The projects below answer these questions with tests that anybody can run again.
 
+**[Open the sample reports](https://ahmedsec8.github.io/)** in your browser, in English or [Arabic](https://ahmedsec8.github.io/ar/).
+
 ## Projects
 
 ### [supabase-access-review](https://github.com/AhmedSec8/supabase-access-review)
@@ -14,7 +16,7 @@ On [Basejump](https://github.com/usebasejump/basejump), an open source app by ot
 
 A report on its demo app, after four rules were loosened on purpose:
 
-<a href="https://github.com/AhmedSec8/supabase-access-review"><img src="https://raw.githubusercontent.com/AhmedSec8/supabase-access-review/main/docs/images/report-en.png" width="520" alt="First page of the report: do not launch yet. Invoices are open to anybody who opens an account."></a>
+<a href="https://ahmedsec8.github.io/reports/supabase-before.html#en"><img src="https://raw.githubusercontent.com/AhmedSec8/supabase-access-review/main/docs/images/report-en.png" width="520" alt="First page of the report: do not launch yet. Invoices are open to anybody who opens an account."></a>
 
 ### [saas-access-control-review](https://github.com/AhmedSec8/saas-access-control-review)
 

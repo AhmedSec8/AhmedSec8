@@ -2,7 +2,7 @@
 
 **Application security for web apps, APIs, Supabase and Android.** I test who can reach what, then verify the fixes. Reports in English and Arabic.
 
-Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? The projects below answer these questions with tests that anybody can run again.
+Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? Did an AI assistant do more than it was told? The projects below answer these questions with tests that anybody can run again.
 
 **[Open the sample reports](https://ahmedsec8.github.io/)** in your browser, in English or [Arabic](https://ahmedsec8.github.io/ar/).
 
@@ -17,6 +17,10 @@ On [Basejump](https://github.com/usebasejump/basejump), an open source app by ot
 A report on its demo app, after four rules were loosened on purpose:
 
 <a href="https://ahmedsec8.github.io/reports/supabase-before.html#en"><img src="https://raw.githubusercontent.com/AhmedSec8/supabase-access-review/main/docs/images/report-en.png" width="520" alt="First page of the report: do not launch yet. Invoices are open to anybody who opens an account."></a>
+
+### [mcp-access-review](https://github.com/AhmedSec8/mcp-access-review)
+
+An AI assistant works in a company's database, CRM and mail. Did it do only what an employee approved? Every change in the three systems is matched with the approvals, in both directions. It runs on open source programs by others: [Twenty](https://github.com/twentyhq/twenty), [postgres-mcp](https://github.com/crystaldba/postgres-mcp) and [mcp-email-server](https://github.com/ai-zerolab/mcp-email-server). [Open the report](https://ahmedsec8.github.io/reports/mcp-en.html).
 
 ### [saas-access-control-review](https://github.com/AhmedSec8/saas-access-control-review)
 

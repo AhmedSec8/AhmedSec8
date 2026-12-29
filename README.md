@@ -2,11 +2,17 @@
 
 **Application security for web apps, APIs, Supabase and Android.** I test who can reach what, then verify the fixes. Reports in English and Arabic.
 
-Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? Did an AI assistant do more than it was told? The projects below answer these questions with tests that anybody can run again.
+Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? Did an AI assistant do more than it was told? Did a customer pay and get nothing? The projects below answer these questions with tests that anybody can run again.
 
 **[Open the sample reports](https://ahmedsec8.github.io/)** in your browser, in English or [Arabic](https://ahmedsec8.github.io/ar/).
 
 ## Projects
+
+### [paid-access-review](https://github.com/AhmedSec8/paid-access-review)
+
+For apps that sell credits or subscriptions through Stripe: did everyone who paid get what they paid for? It sends signed payment events to a local copy of the app, stops the app at every database step, restores an old backup, and compares the database with the money.
+
+On [Open SaaS](https://github.com/wasp-lang/open-saas), an open source app by others, it told the broken version from the fixed one for three publicly reported bugs, in three runs out of three. [Open the report](https://ahmedsec8.github.io/reports/paid-en.html).
 
 ### [supabase-access-review](https://github.com/AhmedSec8/supabase-access-review)
 

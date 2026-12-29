@@ -43,7 +43,7 @@ Can an old response show one user's data to the next user on the same phone? A K
 - The report has the steps, the evidence, the impact and a suggested fix. It also says what I did not test.
 - After the repair I run the same checks again.
 
-I am in the final year of a cybersecurity degree. The projects are built with AI assistance and tested on every change.
+I am in the final year of a cybersecurity degree. The projects are tested on every change.
 
 ## Contact
 

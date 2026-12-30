@@ -30,7 +30,7 @@ An AI assistant works in a company's database, CRM and mail. Did it do only what
 
 ### [saas-access-control-review](https://github.com/AhmedSec8/saas-access-control-review)
 
-Two companies share one app. Seven people sign in and try its operations, and the PostgreSQL database is read to see what really changed. The same review found five permission problems in [VAmPI](https://github.com/erev0s/VAmPI), a public training API.
+Two companies share one app. Seven people sign in and try its operations, and the PostgreSQL database is read to see what really changed. The same review ran on two apps by others: it found five permission problems in [VAmPI](https://github.com/erev0s/VAmPI), a public training API, and none in [Gitea](https://about.gitea.com), where it noticed each of four settings that were changed on purpose. [Open the report](https://ahmedsec8.github.io/reports/saas-gitea.html).
 
 ### [android-session-isolation](https://github.com/AhmedSec8/android-session-isolation)
 

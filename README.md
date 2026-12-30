@@ -34,7 +34,7 @@ Two companies share one app. Seven people sign in and try its operations, and th
 
 ### [android-session-isolation](https://github.com/AhmedSec8/android-session-isolation)
 
-Can an old response show one user's data to the next user on the same phone? A Kotlin test kit with a demo app, the fix and a retest.
+Can an old response show one user's data to the next user on the same phone? A Kotlin test kit with a demo app, the fix and a retest. On [Lissen](https://github.com/AhmedSec8/android-session-isolation/tree/main/examples/lissen), an audiobook player by others, the library screen passed 11 of 11 scenarios unchanged.
 
 ## How I work
 

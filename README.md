@@ -1,10 +1,20 @@
 # Ahmed Obad
 
-**Application security for web apps, APIs, Supabase and Android.** I test who can reach what, then verify the fixes. Reports in English and Arabic.
+**Bug hunter and application security tester for web apps, APIs, Supabase and Android.** I test who can reach what, then verify the fixes. Reports in English and Arabic.
 
 Can one customer see another customer's data? Can someone who left the company still get in? Does an app forget the last person who signed out? Did an AI assistant do more than it was told? Did a customer pay and get nothing? The projects below answer these questions with tests that anybody can run again.
 
 **[Open the sample reports](https://ahmedsec8.github.io/)** in your browser, in English or [Arabic](https://ahmedsec8.github.io/ar/).
+
+## Bug hunting
+
+I look for vulnerabilities on [HackerOne](https://hackerone.com/ahmedsec8) and [Intigriti](https://app.intigriti.com/profile/ahmed_sec1), and both have verified my identity.
+
+- **What I look for:** broken access control (IDOR, BOLA), business logic flaws, and weak sign-in and session handling, in web apps, APIs and Android apps.
+- **What I work with:** Burp Suite, JADX, Frida and ADB, on Kali Linux and a physical Android phone.
+- **How I report:** I stay inside the program's scope, test with my own accounts and report only what I can reproduce. A finding goes to the program alone.
+
+My record there is still new, so judge my work by the projects below.
 
 ## Projects
 
@@ -47,4 +57,4 @@ I am in the final year of a cybersecurity degree. The projects are tested on eve
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahmedsec8/) · [Upwork](https://www.upwork.com/freelancers/~0101a13ce67cd2cf15)
+For a review: [Upwork](https://www.upwork.com/freelancers/~0101a13ce67cd2cf15). For a job: [LinkedIn](https://www.linkedin.com/in/ahmedsec8/). For a private program: [HackerOne](https://hackerone.com/ahmedsec8) or [Intigriti](https://app.intigriti.com/profile/ahmed_sec1).
